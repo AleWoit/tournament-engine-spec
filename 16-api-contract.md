@@ -1,6 +1,6 @@
 # 16 — API Contract (Appendix, Optional)
 
-This is one reasonable way to expose the domain model over HTTP — a sketch, not a requirement. Use GraphQL, gRPC, or anything else that fits your stack; the only thing that matters is that whatever surface you build has a way to trigger every state transition in [04-lifecycle-and-state-machine.md](04-lifecycle-and-state-machine.md) and read every computed result described in files 05–15. Auth/permission specifics are intentionally out of scope (see [00-README.md](00-README.md)) — assume some ambient auth layer gates the write endpoints.
+This is one reasonable way to expose the domain model over HTTP — a sketch, not a requirement. Use GraphQL, gRPC, or anything else that fits your stack; the only thing that matters is that whatever surface you build has a way to trigger every state transition in [04-lifecycle-and-state-machine.md](04-lifecycle-and-state-machine.md) and read every computed result described in files 05–15. Auth/permission specifics are intentionally out of scope (see [README.md](README.md)) — assume some ambient auth layer gates the write endpoints.
 
 ## Resources
 
